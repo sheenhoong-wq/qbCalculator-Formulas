@@ -32,7 +32,6 @@
       }
     }
   ],
-  "download_count": 0,
   "rating_sum": 0,
   "rating_count": 0,
   "authorUid": "uladk5rR9kOZzNudZIV2ISYvWaD2",
@@ -49,5 +48,6 @@
     "ms": ""
   },
   "status": "active",
+  "download_count": 1,
   "file_name": "sheenhoong_车期分期计算器.json"
 }
